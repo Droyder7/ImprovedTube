@@ -1,0 +1,433 @@
+/*--------------------------------------------------------------
+>>> PLAYLIST FILTER STYLES
+--------------------------------------------------------------*/
+
+/* Playlist Filt[data-theme="light"] .playlist-video-item:hover {
+    background-color: r/* Light mode adjustments for video list */
+[data-theme='light'] .video-duration {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+[data-theme='light'] .playlist-placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+[data-theme='light'] .initial-placeholder {
+  color: rgba(0, 0, 0, 0.7);
+}
+
+[data-theme='light'] .loading-state {
+  color: rgba(0, 0, 0, 0.8);
+}
+
+[data-theme='light'] .load-videos-btn {
+  border-color: #1976d2;
+  color: #1976d2;
+}
+
+[data-theme='light'] .load-videos-btn:hover {
+  background-color: #1976d2;
+  color: white;
+}
+
+[data-theme='light'] .playlist-video-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='light'] .playlist-video-list {
+  background-color: rgba(0, 0, 0, 0.02);
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='light'] .playlist-video-list::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+[data-theme='light'] .playlist-video-list::-webkit-scrollbar-thumb {
+  background: rgba(0, 0, 0, 0.2);
+}
+
+[data-theme='light'] .playlist-video-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(0, 0, 0, 0.3);
+}
+Button */ .satus-button--playlist-filter {
+  display: flex;
+  align-items: center;
+  padding: 12px 16px;
+  margin: 4px 0;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.satus-button--playlist-filter:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Playlist Videos Section */
+.playlist-videos-container {
+  margin: 16px 0;
+}
+
+.playlist-videos-title {
+  font-weight: 600;
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: inherit;
+}
+
+/* Load Videos Button */
+.load-videos-btn {
+  width: 100%;
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: 2px solid #1976d2;
+  background-color: transparent;
+  color: #1976d2;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-bottom: 16px;
+  font-size: 14px;
+}
+
+.load-videos-btn:hover {
+  background-color: #1976d2;
+  color: white;
+  transform: translateY(-1px);
+}
+
+.load-videos-btn:active {
+  transform: translateY(0);
+}
+
+/* Loading state */
+.loading-state {
+  text-align: center;
+  padding: 40px 20px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 14px;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    opacity: 0.8;
+  }
+  50% {
+    opacity: 0.4;
+  }
+}
+
+/* Initial placeholder styling */
+.initial-placeholder {
+  text-align: center;
+  padding: 30px 20px;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.initial-placeholder .placeholder-icon {
+  font-size: 40px;
+  margin-bottom: 12px;
+  opacity: 0.7;
+}
+
+.initial-placeholder .placeholder-text {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.initial-placeholder .placeholder-subtext {
+  font-size: 12px;
+  opacity: 0.8;
+}
+
+.playlist-video-list {
+  max-height: 400px;
+  overflow-y: auto;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 8px;
+  background-color: rgba(255, 255, 255, 0.02);
+}
+
+.playlist-video-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.playlist-video-list::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 3px;
+}
+
+.playlist-video-list::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 3px;
+}
+
+.playlist-video-list::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.playlist-video-item {
+  display: flex;
+  gap: 12px;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 8px;
+  transition: background-color 0.2s ease;
+  cursor: pointer;
+}
+
+.playlist-video-item:hover {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.playlist-video-item:last-child {
+  margin-bottom: 0;
+}
+
+.video-thumbnail {
+  position: relative;
+  flex-shrink: 0;
+  width: 80px;
+  height: 45px;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.video-thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.video-index {
+  position: absolute;
+  top: 4px;
+  left: 4px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 10px;
+  font-weight: 600;
+  padding: 2px 4px;
+  border-radius: 2px;
+  min-width: 16px;
+  text-align: center;
+}
+
+.video-info {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 4px;
+}
+
+.video-title {
+  font-size: 13px;
+  line-height: 1.3;
+  font-weight: 500;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: inherit;
+}
+
+.video-duration {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 400;
+}
+
+/* Placeholder when no playlist is detected */
+.playlist-placeholder {
+  text-align: center;
+  padding: 40px 20px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.placeholder-icon {
+  font-size: 48px;
+  margin-bottom: 16px;
+  opacity: 0.5;
+}
+
+.placeholder-text {
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.placeholder-subtext {
+  font-size: 12px;
+  opacity: 0.7;
+}
+
+/* Dark mode adjustments for video list */
+[data-theme='dark'] .video-duration {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+[data-theme='dark'] .playlist-placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* Light mode adjustments for video list */
+[data-theme='light'] .video-duration {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+[data-theme='light'] .playlist-placeholder {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+[data-theme='light'] .playlist-video-item:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+
+/* Filter Actions Container */
+.filter-actions {
+  display: flex;
+  gap: 12px;
+  padding: 16px 0;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* Filter Action Buttons */
+.apply-filters-btn,
+.reset-filters-btn {
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 120px;
+}
+
+.apply-filters-btn {
+  background-color: #1976d2;
+  color: white;
+}
+
+.apply-filters-btn:hover {
+  background-color: #1565c0;
+  transform: translateY(-1px);
+}
+
+.reset-filters-btn {
+  background-color: #f44336;
+  color: white;
+}
+
+.reset-filters-btn:hover {
+  background-color: #d32f2f;
+  transform: translateY(-1px);
+}
+
+/* Textarea Styling for Keywords */
+.satus-textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: inherit;
+  resize: vertical;
+  font-family: inherit;
+}
+
+.satus-textarea:focus {
+  outline: none;
+  border-color: #1976d2;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Slider Styling */
+.satus-slider {
+  margin: 8px 0;
+}
+
+/* Select Styling */
+.satus-select {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 4px;
+  background-color: rgba(255, 255, 255, 0.05);
+  color: inherit;
+}
+
+.satus-select:focus {
+  outline: none;
+  border-color: #1976d2;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+/* Filter Section Spacing */
+.satus-section--card .satus-switch,
+.satus-section--card .satus-slider,
+.satus-section--card .satus-select,
+.satus-section--card .satus-textarea {
+  margin-bottom: 12px;
+}
+
+.satus-section--card .satus-switch:last-child,
+.satus-section--card .satus-slider:last-child,
+.satus-section--card .satus-select:last-child,
+.satus-section--card .satus-textarea:last-child {
+  margin-bottom: 0;
+}
+
+/* Dark mode adjustments */
+[data-theme='dark'] .apply-filters-btn {
+  background-color: #2196f3;
+}
+
+[data-theme='dark'] .apply-filters-btn:hover {
+  background-color: #1976d2;
+}
+
+[data-theme='dark'] .reset-filters-btn {
+  background-color: #f44336;
+}
+
+[data-theme='dark'] .reset-filters-btn:hover {
+  background-color: #d32f2f;
+}
+
+/* Light mode adjustments */
+[data-theme='light'] .satus-textarea,
+[data-theme='light'] .satus-select {
+  background-color: rgba(0, 0, 0, 0.05);
+  border-color: rgba(0, 0, 0, 0.2);
+  color: #333;
+}
+
+[data-theme='light'] .satus-textarea:focus,
+[data-theme='light'] .satus-select:focus {
+  background-color: rgba(0, 0, 0, 0.1);
+  border-color: #1976d2;
+}
+
+/* Responsive design */
+@media (max-width: 480px) {
+  .filter-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .apply-filters-btn,
+  .reset-filters-btn {
+    width: 100%;
+    max-width: 200px;
+  }
+}

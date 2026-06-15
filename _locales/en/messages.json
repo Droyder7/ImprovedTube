@@ -1,4 +1,5 @@
 {
+<<<<<<< Updated upstream
   "preferredDubbingLanguage": {
 		"message": "Preferred dubbing language"
 	},
@@ -7,6 +8,60 @@
   },
   "hideMerchShelf": {
     "message": "Hide 'Merch Shelf'"
+=======
+  "hideTopLoadingBar": { "message": "Hide Top Loading Bar" },
+  "withoutVideos": { "message": "'Empty', without video previews" },
+  "hideBannerAds": { "message": "Hide Banner Ads (YouTube might deny)" },
+  "keyScene": { "message": "⚡Jump to the Most Replayed Scene/s" },
+  "hideAISummary": { "message": "Hide AI Summaries" },
+  "requirePassword": {
+    "message": "Require password to change ImprovedTube settings"
+  },
+  "passwordOptions": { "message": "Password options" },
+  "enterPassword": { "message": "Please enter your 4-digit code." },
+
+  "qualityWhenRunningOnBattery": {
+    "message": "Quality, when running on battery"
+  },
+  "pauseWhileIUnplugTheCharger": {
+    "message": "Pause when I unplug the charger"
+  },
+  "whenBatteryIslowDecreaseQuality": {
+    "message": "Low battery: Decrease the quality"
+  },
+  "analytics": {
+    "message": "Analytics"
+  },
+  "purchase": {
+    "message": "Purchase"
+  },
+  "join": {
+    "message": "Join"
+  },
+  "improvedTubeSidePanel": {
+    "message": "ImprovedTube: Browser Sidepanel"
+  },
+  "cursorLighting": {
+    "message": "Dim Youtube's Pages, except what I mouse-over!"
+  },
+  "youtubesLight": {
+    "message": "YouTube's Light"
+  },
+  "popupAd": {
+    "message": "Pop-up ad: Hide"
+  },
+  "hideWatchedVideos": {
+    "message": "Hide watched videos"
+  },
+  "ambientLighting": {
+    "message": "Ambient lighting"
+  },
+  "undoTheNewSidebar": {
+    "message": "Undo the new sidebar!"
+  },
+  "hideLogo": {
+    "message": "Logo: Hide!"
+>>>>>>> Stashed changes
   },
   "about": {
     "message": "About"
@@ -26,12 +81,21 @@
   "activatedFeatures": {
     "message": "Activated features"
   },
+<<<<<<< Updated upstream
   "activateFitToWindow": {
     "message": "Fit to window"
   },
   "activateFullscreen": {
     "message": "Fullscreen"
   },
+=======
+  "activateFullscreen": {
+    "message": "Fullscreen"
+  },
+  "activateFitToWindow": {
+    "message": "Fit to window"
+  },
+>>>>>>> Stashed changes
   "activeFeatures": {
     "message": "My active features"
   },
@@ -71,12 +135,15 @@
   "amber": {
     "message": "Amber"
   },
+<<<<<<< Updated upstream
   "ambientLighting": {
     "message": "Ambient lighting"
   },
   "analytics": {
     "message": "Analytics"
   },
+=======
+>>>>>>> Stashed changes
   "analyzer": {
     "message": "Analyzer"
   },
@@ -107,18 +174,24 @@
   "ARROWUP": {
     "message": "⇧"
   },
+<<<<<<< Updated upstream
   "ask": {
     "message": "Ask"
   },
+=======
+>>>>>>> Stashed changes
   "atHistory": {
     "message": "at 'History'"
   },
   "atSubscriptions": {
     "message": "at 'Subscriptions'"
   },
+<<<<<<< Updated upstream
   "removeSubscriptionsLiveStreams": {
     "message": "Hide live streams at 'Subscriptions'"
   },
+=======
+>>>>>>> Stashed changes
   "atTrending": {
     "message": "at 'Trending'"
   },
@@ -131,9 +204,24 @@
   "auto": {
     "message": "Auto"
   },
+<<<<<<< Updated upstream
   "Auto_PiP_picture_in_picture": {
     "message": "Auto-PiP (Picture in Picture)"
   },
+=======
+  "autoplay": {
+    "message": "Autoplay"
+  },
+  "Auto_PiP_picture_in_picture": {
+    "message": "Auto-PiP (Picture in Picture)"
+  },
+  "playerAutoPipOutside": {
+    "message": "Auto-PiP only outside source Tab"
+  },
+  "PipRequiresUserInteraction": {
+    "message": "PiP requires recent User interaction with source page. This is Chrome Picture-in-Picture API limitations and we cant do anything to bypass it. Works best with Autoplay disabled and manual Play control or deliberately clicking somewhere on the page before switching Tabs."
+  },
+>>>>>>> Stashed changes
   "autoFullscreen": {
     "message": "Auto-fullscreen"
   },
@@ -143,6 +231,7 @@
   "autoPictureInPicture": {
     "message": "Auto Picture-In-Picture"
   },
+<<<<<<< Updated upstream
   "autoplay": {
     "message": "Autoplay"
   },
@@ -151,6 +240,13 @@
   },
   "autoPlayNextShort": {
     "message": "Shorts up next autoplay"
+=======
+  "autoplayDisable": {
+    "message": "Force Autoplay Off"
+  },
+  "preventShortVideoAutoloop": {
+    "message": "Prevent short videos from auto-looping"
+>>>>>>> Stashed changes
   },
   "avoidAv1": {
     "message": "Avoid AV1"
@@ -221,12 +317,15 @@
   "bluelight": {
     "message": "Bluelight"
   },
+<<<<<<< Updated upstream
   "bottomLeft": {
     "message": "Bottom left"
   },
   "bottomRight": {
     "message": "Bottom right"
   },
+=======
+>>>>>>> Stashed changes
   "brightness": {
     "message": "Brightness"
   },
@@ -248,9 +347,12 @@
   "bug": {
     "message": "Bug"
   },
+<<<<<<< Updated upstream
   "bulkDeleteByProgress": {
     "message": "Bulk delete videos by watch progress"
   },
+=======
+>>>>>>> Stashed changes
   "buttons": {
     "message": "Buttons"
   },
@@ -260,12 +362,15 @@
   "categories": {
     "message": "Categories"
   },
+<<<<<<< Updated upstream
   "categoryRefreshButton": {
     "message": "Add category refresh button"
   },
   "changeThumbnailsPerRow": {
     "message": "Thumbnails per Row"
   },
+=======
+>>>>>>> Stashed changes
   "channel": {
     "message": "Channel"
   },
@@ -281,12 +386,15 @@
   "characterEdgeStyle": {
     "message": "Character Edge Style"
   },
+<<<<<<< Updated upstream
   "cinemaMode": {
     "message": "Cinema Mode"
   },
   "clickableLinksInDescription": {
     "message": "Right click to copy links in video descriptions"
   },
+=======
+>>>>>>> Stashed changes
   "clip": {
     "message": "Clip"
   },
@@ -323,12 +431,19 @@
   "cookies": {
     "message": "Cookies"
   },
+<<<<<<< Updated upstream
+=======
+  "cores": {
+    "message": "Cores"
+  },
+>>>>>>> Stashed changes
   "copyVideoId": {
     "message": "📋 Copy Video ID"
   },
   "copyVideoUrl": {
     "message": "Copy Video Full URL"
   },
+<<<<<<< Updated upstream
   "copyTranscript": {
     "message": "📋 Copy Transcript"
   },
@@ -341,15 +456,20 @@
   "cores": {
     "message": "Cores"
   },
+=======
+>>>>>>> Stashed changes
   "cropChapterTitles": {
     "message": "Crop Chapter Titles"
   },
   "Currently_requiring_a_YouTube_API_key": {
     "message": "(Currently requiring a YouTube-API-key: )"
   },
+<<<<<<< Updated upstream
   "cursorLighting": {
     "message": "Dim Youtube's Pages, except what I mouse-over!"
   },
+=======
+>>>>>>> Stashed changes
   "custom": {
     "message": "Custom"
   },
@@ -419,9 +539,12 @@
   "description": {
     "message": "Description"
   },
+<<<<<<< Updated upstream
   "disableSidebarScroll": {
     "message": "Disable sidebar scroll"
   },
+=======
+>>>>>>> Stashed changes
   "description_ext": {
     "message": "YouTube, tidy & smart? Supercharge YouTube! Give it strong features, filter only the videos you want & exactly the look you like"
   },
@@ -440,6 +563,7 @@
   "dim": {
     "message": "Dim"
   },
+<<<<<<< Updated upstream
   "disableAutoDubbing": {
     "message": "Disable auto dubbing"
   },
@@ -464,6 +588,17 @@
   "dislikingAVideoAddsItToBlocklist": {
     "message": "Disliking a video adds it to Blocklist"
   },
+=======
+  "disabled": {
+    "message": "Disabled"
+  },
+  "disableThumbnailPlayback": {
+    "message": "Disable video playback on hover"
+  },
+  "dislike": {
+    "message": "Dislike"
+  },
+>>>>>>> Stashed changes
   "displayDayOfTheWeak": {
     "message": "Display day of the week"
   },
@@ -503,6 +638,7 @@
   "enabledForced": {
     "message": "Enabled (forced)"
   },
+<<<<<<< Updated upstream
   "enterPassword": {
     "message": "Please enter your 4-digit code."
   },
@@ -512,6 +648,8 @@
   "excludeShortsInPlayAll": {
     "message": "Exclude Shorts when using \"Play all\""
   },
+=======
+>>>>>>> Stashed changes
   "expanded": {
     "message": "Expanded"
   },
@@ -584,6 +722,7 @@
   "foundABug": {
     "message": "Found a bug?"
   },
+<<<<<<< Updated upstream
   "fullScreenQuality": {
     "message": "Fullscreen quality"
   },
@@ -593,6 +732,8 @@
   "fullscreenReturn": {
     "message": "Fullscreen return"
   },
+=======
+>>>>>>> Stashed changes
   "fullWindow": {
     "message": "Full height"
   },
@@ -668,18 +809,24 @@
   "Hide_YouTube_Logo": {
     "message": "Hide YouTube Logo"
   },
+<<<<<<< Updated upstream
   "hideAISummary": {
     "message": "Hide AI Summaries"
   },
+=======
+>>>>>>> Stashed changes
   "hideAnimatedThumbnails": {
     "message": "Hide animated thumbnails"
   },
   "hideAnnotations": {
     "message": "Hide annotations"
   },
+<<<<<<< Updated upstream
   "hideBannerAds": {
     "message": "Hide Banner Ads (YouTube might deny)"
   },
+=======
+>>>>>>> Stashed changes
   "hideCards": {
     "message": "Hide cards"
   },
@@ -719,9 +866,12 @@
   "hideIncludesPaidPromotion": {
     "message": "Hide \"Includes Paid Promotion\""
   },
+<<<<<<< Updated upstream
   "hideLogo": {
     "message": "Logo: Hide!"
   },
+=======
+>>>>>>> Stashed changes
   "hideMore": {
     "message": "Hide '...'"
   },
@@ -737,9 +887,12 @@
   "hidePlaylist": {
     "message": "Hide playlist"
   },
+<<<<<<< Updated upstream
   "hideProgressBarPreview": {
     "message": "Hide progress bar preview"
   },
+=======
+>>>>>>> Stashed changes
   "hideReport": {
     "message": "Hide 'Report'"
   },
@@ -752,15 +905,21 @@
   "hideSkipOverlay": {
     "message": "Hide 5 second skip animation"
   },
+<<<<<<< Updated upstream
   "hideSponsoredVideosOnHome": {
     "message": "Hide sponsored videos on Home page"
   },
   "hidePauseOverlay": {
     "message": "Hide Pause Overlay"
+=======
+  "hideThumbnailOverlay": {
+    "message": "Hide buttons on thumbnails"
+>>>>>>> Stashed changes
   },
   "hideThumbnailDots": {
     "message": "Hide '⫶' (more actions) on thumbnails"
   },
+<<<<<<< Updated upstream
   "hideThumbnailIcon": {
     "message": "Hide thumbnail icon"
   },
@@ -776,15 +935,29 @@
   "hideVideoTitleFullScreen": {
     "message": "Hide video title in fullscreen"
   },
+=======
+  "hideThumbnails": {
+    "message": "Hide thumbnails"
+  },
+  "hideVideoTitleFullScreen": {
+    "message": "Hide video title in fullscreen"
+  },
+  "hideThumbnailIcon": {
+    "message": "Hide thumbnail icon"
+  },
+>>>>>>> Stashed changes
   "hideViewsCount": {
     "message": "Hide views count"
   },
   "hideVoiceSearchButton": {
     "message": "Hide voice search button"
   },
+<<<<<<< Updated upstream
   "hideWatchedVideos": {
     "message": "Hide watched videos"
   },
+=======
+>>>>>>> Stashed changes
   "high": {
     "message": "High"
   },
@@ -827,9 +1000,12 @@
   "improvedtubeLanguage": {
     "message": "ImprovedTube"
   },
+<<<<<<< Updated upstream
   "improvedTubeSidePanel": {
     "message": "ImprovedTube: Browser Sidepanel"
   },
+=======
+>>>>>>> Stashed changes
   "improvedtubeVersion": {
     "message": "ImprovedTube version"
   },
@@ -848,12 +1024,15 @@
   "items": {
     "message": "Items"
   },
+<<<<<<< Updated upstream
   "join": {
     "message": "Join"
   },
   "keyScene": {
     "message": "⚡Jump to the Most Replayed Scene/s"
   },
+=======
+>>>>>>> Stashed changes
   "language": {
     "message": "Language"
   },
@@ -863,21 +1042,27 @@
   "languages": {
     "message": "Languages"
   },
+<<<<<<< Updated upstream
   "lastWatchedFormat": {
     "message": "Time format"
   },
   "lastWatchedOverlayPosition": {
     "message": "Overlay position"
   },
+=======
+>>>>>>> Stashed changes
   "layerAnimationScale": {
     "message": "Layer animation scale"
   },
   "layout": {
     "message": "Layout"
   },
+<<<<<<< Updated upstream
   "Left_Side_Menu": {
     "message": "Left Side Menu"
   },
+=======
+>>>>>>> Stashed changes
   "legacyYoutube": {
     "message": "Legacy YouTube"
   },
@@ -1019,9 +1204,12 @@
   "openPopupPlayer": {
     "message": "Open video/playlist in a new window"
   },
+<<<<<<< Updated upstream
   "Optimal": {
     "message": "Optimal"
   },
+=======
+>>>>>>> Stashed changes
   "optimizeCodecForHardwareAcceleration": {
     "message": "Optimize Codec for hardware acceleration"
   },
@@ -1040,6 +1228,7 @@
   "overlay": {
     "message": "Overlay"
   },
+<<<<<<< Updated upstream
   "passwordOptions": {
     "message": "Password options"
   },
@@ -1049,6 +1238,8 @@
   "pauseWhileIUnplugTheCharger": {
     "message": "Pause when I unplug the charger"
   },
+=======
+>>>>>>> Stashed changes
   "permissions": {
     "message": "Permissions"
   },
@@ -1058,9 +1249,12 @@
   "pink": {
     "message": "Pink"
   },
+<<<<<<< Updated upstream
   "PipRequiresUserInteraction": {
     "message": "PiP requires recent User interaction with source page. This is Chrome Picture-in-Picture API limitations and we cant do anything to bypass it. Works best with Autoplay disabled and manual Play control or deliberately clicking somewhere on the page before switching Tabs."
   },
+=======
+>>>>>>> Stashed changes
   "plain": {
     "message": "Plain"
   },
@@ -1073,6 +1267,7 @@
   "playbackSpeed": {
     "message": "Playback speed"
   },
+<<<<<<< Updated upstream
   "playbackSpeedButton": {
     "message": "Playback speed button"
   },
@@ -1091,12 +1286,18 @@
   "player_cinema_mode_button": {
     "message": "Cinema Mode"
   },
+=======
+  "player": {
+    "message": "Player"
+  },
+>>>>>>> Stashed changes
   "player_dont_speed_education": {
     "message": "Don't speed up the (rare) category: Education"
   },
   "player_fit_to_win_button": {
     "message": "Fit to window"
   },
+<<<<<<< Updated upstream
   "player_playback_speed_button": {
     "message": "Playback Speed Button"
   },
@@ -1118,6 +1319,26 @@
   "playerPlaybackSpeedStep": {
     "message": "Playback Speed Step"
   },
+=======
+  "player_rewind_and_forward_buttons": {
+    "message": "Rewind/forward buttons"
+  },
+  "player_cinema_mode_button": {
+    "message": "Cinema Mode"
+  },
+  "player_auto_hide_cinema_mode_when_paused": {
+    "message": "Auto Hide Cinema Mode on Pause"
+  },
+  "player_auto_cinema_mode": {
+    "message": "Auto Cinema Mode"
+  },
+  "player_rotate_button": {
+    "message": "Rotate video"
+  },
+  "playerColor": {
+    "message": "Progress bar color"
+  },
+>>>>>>> Stashed changes
   "playerSize": {
     "message": "Player size"
   },
@@ -1127,21 +1348,96 @@
   "playlists": {
     "message": "Playlists"
   },
+<<<<<<< Updated upstream
   "playPause": {
     "message": "Play / Pause"
   },
   "popupAd": {
     "message": "Pop-up ad: Hide"
   },
+=======
+  "playlistFilter": {
+    "message": "Playlist Filter"
+  },
+  "playlistVideos": {
+    "message": "Playlist Videos"
+  },
+  "loadVideos": {
+    "message": "Load Videos"
+  },
+  "filterByDuration": {
+    "message": "Filter by duration"
+  },
+  "minimumDuration": {
+    "message": "Minimum duration (seconds)"
+  },
+  "maximumDuration": {
+    "message": "Maximum duration (seconds)"
+  },
+  "filterByViews": {
+    "message": "Filter by views"
+  },
+  "minimumViews": {
+    "message": "Minimum views"
+  },
+  "maximumViews": {
+    "message": "Maximum views"
+  },
+  "filterByUploadDate": {
+    "message": "Filter by upload date"
+  },
+  "dateRange": {
+    "message": "Date range"
+  },
+  "lastHour": {
+    "message": "Last hour"
+  },
+  "today": {
+    "message": "Today"
+  },
+  "thisWeek": {
+    "message": "This week"
+  },
+  "thisMonth": {
+    "message": "This month"
+  },
+  "thisYear": {
+    "message": "This year"
+  },
+  "filterByKeywords": {
+    "message": "Filter by keywords"
+  },
+  "includeKeywords": {
+    "message": "Include keywords"
+  },
+  "excludeKeywords": {
+    "message": "Exclude keywords"
+  },
+  "hideVideosFromSubscriptions": {
+    "message": "Hide videos from subscriptions"
+  },
+  "applyFilters": {
+    "message": "Apply Filters"
+  },
+  "resetFilters": {
+    "message": "Reset Filters"
+  },
+  "playPause": {
+    "message": "Play / Pause"
+  },
+>>>>>>> Stashed changes
   "popupPlayer": {
     "message": "Popup player"
   },
   "popupWindowButtons": {
     "message": "Add a popup-player-button to each thumbnail"
   },
+<<<<<<< Updated upstream
   "watchLaterButtons": {
     "message": "Add a Watch Later button to thumbnails"
   },
+=======
+>>>>>>> Stashed changes
   "position": {
     "message": "Position"
   },
@@ -1151,9 +1447,12 @@
   "pressAnyKeyOrUseMouseWheel": {
     "message": "Press any key or use mouse wheel"
   },
+<<<<<<< Updated upstream
   "preventShortVideoAutoloop": {
     "message": "Prevent short videos from auto-looping"
   },
+=======
+>>>>>>> Stashed changes
   "previousVideo": {
     "message": "Previous video"
   },
@@ -1163,9 +1462,12 @@
   "pullSyncSettings": {
     "message": "Pull"
   },
+<<<<<<< Updated upstream
   "purchase": {
     "message": "Purchase"
   },
+=======
+>>>>>>> Stashed changes
   "purple": {
     "message": "Purple"
   },
@@ -1175,6 +1477,7 @@
   "quality": {
     "message": "Quality"
   },
+<<<<<<< Updated upstream
   "qualityWhenRunningOnBattery": {
     "message": "Quality, when running on battery"
   },
@@ -1184,6 +1487,11 @@
   "quickDeleteShortcut": {
     "message": "Quick delete shortcut buttons"
   },
+=======
+  "qualityWithoutFocus": {
+    "message": "Quality without focus"
+  },
+>>>>>>> Stashed changes
   "raised": {
     "message": "Raised"
   },
@@ -1202,6 +1510,7 @@
   "redDislikeButton": {
     "message": "Red when disliked"
   },
+<<<<<<< Updated upstream
   "refreshCategories": {
     "message": "Refresh categories"
   },
@@ -1220,12 +1529,21 @@
   "returnYoutubeDislikeDescription": {
     "message": "Display video dislike counts using Return YouTube Dislike API"
   },
+=======
+  "relatedVideos": {
+    "message": "Related videos"
+  },
+  "remote": {
+    "message": "Play on TV"
+  },
+>>>>>>> Stashed changes
   "Remove": {
     "message": "Remove"
   },
   "removeBlackBars": {
     "message": "Remove black bars when full screen"
   },
+<<<<<<< Updated upstream
   "removeContextButtons": {
     "message": "Remove context buttons on shorts"
   },
@@ -1235,6 +1553,11 @@
   "removeMemberOnly": {
     "message": "Remove member only videos"
   },
+=======
+  "removeIcons": {
+    "message": "Remove icons"
+  },
+>>>>>>> Stashed changes
   "removeName": {
     "message": "Remove name"
   },
@@ -1244,15 +1567,19 @@
   "removePlaylistParam": {
     "message": "Skip playlist when opening videos in new tab"
   },
+<<<<<<< Updated upstream
   "removePlayables": {
     "message": "Hide playables"
   },
+=======
+>>>>>>> Stashed changes
   "removeRelatedSearchResults": {
     "message": "Remove related search results"
   },
   "removeShortsReelSearchResults": {
     "message": "Remove Shorts reel from search results"
   },
+<<<<<<< Updated upstream
   "removeSubscriptionsMostRelevant": {
     "message": "Hide 'Most relevant' section on Subscriptions page"
   },
@@ -1262,15 +1589,20 @@
   "RemoveSubtitlesForLyrics": {
     "message": "Remove subtitles for lyrics"
   },
+=======
+>>>>>>> Stashed changes
   "repeat": {
     "message": "Repeat"
   },
   "report": {
     "message": "Report"
   },
+<<<<<<< Updated upstream
   "requirePassword": {
     "message": "Require password to change ImprovedTube settings"
   },
+=======
+>>>>>>> Stashed changes
   "reset": {
     "message": "Reset"
   },
@@ -1283,9 +1615,12 @@
   "reverse": {
     "message": "Reverse"
   },
+<<<<<<< Updated upstream
   "revertTheaterModeButtonSizes": {
     "message": "Revert Theater Mode Button Sizes"
   },
+=======
+>>>>>>> Stashed changes
   "rotate": {
     "message": "Rotate"
   },
@@ -1316,9 +1651,12 @@
   "searchBarOnly": {
     "message": "Search bar only"
   },
+<<<<<<< Updated upstream
   "secondaryColor": {
     "message": "Secondary color"
   },
+=======
+>>>>>>> Stashed changes
   "seekBackward10Seconds": {
     "message": "Seek backward 10 seconds"
   },
@@ -1352,6 +1690,7 @@
   "shortcuts": {
     "message": "Shortcuts"
   },
+<<<<<<< Updated upstream
   "ShortsForceTheStandardPlayer": {
     "message": "Shorts: Force to use the standard player"
   },
@@ -1364,12 +1703,15 @@
   "shortsAlwaysShowFullscreen": {
     "message": "Fullscreen Button"
   },
+=======
+>>>>>>> Stashed changes
   "showCardsOnMouseHover": {
     "message": "Show cards on mouse hover"
   },
   "showChannelVideosCount": {
     "message": "Show channel videos count"
   },
+<<<<<<< Updated upstream
   "ccIndicator": {
     "message": "Restore CC (subtitles) indicator on channel Videos page"
   },
@@ -1379,6 +1721,11 @@
   "showLastWatchedOverlay": {
     "message": "Show 'Last watched' overlay on thumbnails"
   },
+=======
+  "showExactDate": {
+    "message": "Show Exact Date"
+  },
+>>>>>>> Stashed changes
   "showLess": {
     "message": "Show less"
   },
@@ -1400,9 +1747,12 @@
   "Sidebar_simple_alternative": {
     "message": "Sidebar (simple alternative)"
   },
+<<<<<<< Updated upstream
   "smartSpeed": {
     "message": "Speed up lesser-watched sections"
   },
+=======
+>>>>>>> Stashed changes
   "softwareInformation": {
     "message": "Software information"
   },
@@ -1412,9 +1762,12 @@
   "squaredUserImages": {
     "message": "Squared user images"
   },
+<<<<<<< Updated upstream
   "squaredThumbnails": {
     "message": "Squared thumbnails"
   },
+=======
+>>>>>>> Stashed changes
   "static": {
     "message": "Static"
   },
@@ -1424,9 +1777,12 @@
   "step": {
     "message": "Step"
   },
+<<<<<<< Updated upstream
   "stickyNavigation": {
     "message": "Sticky Navigation"
   },
+=======
+>>>>>>> Stashed changes
   "stop": {
     "message": "Stop"
   },
@@ -1445,11 +1801,28 @@
   "Subtitle_Capture_including_the_current_words": {
     "message": "Subtitle (Capture including the current words)"
   },
+<<<<<<< Updated upstream
   "subtitleLine": {
     "message": "Hide subtitle red line"
   },
   "subtitles": {
     "message": "Subtitles"
+=======
+  "subtitles": {
+    "message": "Subtitles"
+  },
+  "subtitleLine": {
+    "message": "Hide subtitle red line"
+  },
+  "removeContextButtons": {
+    "message": "Remove context buttons on shorts"
+  },
+  "RemoveSubtitlesForLyrics": {
+    "message": "Remove subtitles for lyrics"
+  },
+  "removeMemberOnly": {
+    "message": "Remove member only videos"
+>>>>>>> Stashed changes
   },
   "sunset": {
     "message": "Sunset"
@@ -1493,6 +1866,7 @@
   "thumbnails": {
     "message": "Thumbnails"
   },
+<<<<<<< Updated upstream
   "thumbnailGrayscale":{
     "message":"Thumbnail Grayscale"
   },
@@ -1505,6 +1879,8 @@
   "classicThumbnailMetadata": {
     "message": "Classic thumbnail metadata (X views · Y months ago)"
   },
+=======
+>>>>>>> Stashed changes
   "thumbnailsQuality": {
     "message": "Thumbnails Quality"
   },
@@ -1532,12 +1908,15 @@
   "topChat": {
     "message": "Top chat"
   },
+<<<<<<< Updated upstream
   "topLeft": {
     "message": "Top left"
   },
   "topRight": {
     "message": "Top right"
   },
+=======
+>>>>>>> Stashed changes
   "trackWatchedVideos": {
     "message": "Track watched videos"
   },
@@ -1553,9 +1932,12 @@
   "transparentBackground": {
     "message": "Transparent background"
   },
+<<<<<<< Updated upstream
   "transparentBackgroundAlternative": {
     "message": "Transparent background alternative"
   },
+=======
+>>>>>>> Stashed changes
   "transparentColor": {
     "message": "Transparent"
   },
@@ -1568,9 +1950,12 @@
   "type": {
     "message": "Type"
   },
+<<<<<<< Updated upstream
   "undoTheNewSidebar": {
     "message": "Undo the new sidebar!"
   },
+=======
+>>>>>>> Stashed changes
   "upNextAutoplay": {
     "message": "Up next autoplay"
   },
@@ -1607,9 +1992,12 @@
   "watchTime": {
     "message": "Watch time"
   },
+<<<<<<< Updated upstream
   "whenBatteryIslowDecreaseQuality": {
     "message": "Low battery: Decrease the quality"
   },
+=======
+>>>>>>> Stashed changes
   "whenPaused": {
     "message": "When paused"
   },
@@ -1628,9 +2016,12 @@
   "with_scrollbars": {
     "message": "with scrollbars?"
   },
+<<<<<<< Updated upstream
   "withoutVideos": {
     "message": "'Empty', without video previews"
   },
+=======
+>>>>>>> Stashed changes
   "yellow": {
     "message": "Yellow"
   },
@@ -1658,6 +2049,7 @@
   "youtubesDark": {
     "message": "YouTube's Dark"
   },
+<<<<<<< Updated upstream
   "youtubesLight": {
     "message": "YouTube's Light"
   },
@@ -1696,5 +2088,21 @@
   },
   "autoVideoRecovery": {
   "message": "Auto video recovery"
+=======
+  "pauseWhileIAmTypingOnYouTube": {
+    "message": "Pause when I'm typing on YouTube"
+  },
+  "clickableLinksInDescription": {
+    "message": "Right click to copy links in video descriptions"
+  },
+  "changeThumbnailsPerRow": {
+    "message": "Thumbnails per Row"
+  },
+  "disableLikesAnimation": {
+    "message": "Disable likes animation"
+  },
+  "disableAutoDubbing": {
+    "message": "Disable auto dubbing"
+>>>>>>> Stashed changes
   }
 }
